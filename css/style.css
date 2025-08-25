@@ -8,3 +8,94 @@ a{
     color: black; /* altera a cor de todos os links das páginas */
 }
 
+/* header */
+header {
+  padding: 3vw 10vw 2vw 10vw;
+}
+header a {
+  color: #0D0E43;
+}
+header nav {
+    display: flex;
+    justify-content: space-between;
+    left: auto;
+    align-items: center;
+}
+header nav ul{
+      display: flex;
+}
+header nav ul li {
+      margin: 0 10px 0 10px;
+      position: relative;
+}
+header nav ul li ul {
+  display: none;
+}
+header nav ul li:hover ul {
+  display: block;
+  position: absolute;
+}
+header nav h1 {
+  font-weight: bold;
+  font-size: 2rem;
+}
+.atual {
+  color: #FB2E86;
+}
+
+/* banner */
+.banner {
+  display: flex;
+  background-color: #F2F0FF;
+}
+.bannerTexts {
+  padding: 7vw 0 7vw 0;
+}
+.banner h3 {
+  color: #FB2E86;
+  font-size: 1.25rem;
+  margin-bottom: 10px;
+}
+.banner h2 {
+  font-weight: bold;
+  font-size: 4rem;
+  margin-bottom: 15px;
+}
+.banner p span {
+  color: #8A8FB9;
+  font-size: 1.1rem;
+}
+.banner p button {
+  background-color: #FB2E86;
+  color: white;
+  padding: 16px 28px 16px 28px;
+  border-radius: 2px;
+  margin-top: 70px;
+}
+.poltronaImage {
+  padding: 2vw 0 2vw 0;
+  margin-right: 3vw;
+}
+.luminariaImage {
+  margin-left: 3vw;
+}
+
+/* produtos */
+.produtos {
+  padding: 5vw 10vw 5vw 10vw;
+}
+.produtos h2 {
+  text-align: center;
+  color: #1A0B5B;
+  font-weight: bold;
+  font-size: 2rem;
+}
+.produtos ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  color: #151875;
+}
+.produtos ul li {
+  width: 30%;
+}
