@@ -99,3 +99,72 @@ header nav h1 {
 .produtos ul li {
   width: 30%;
 }
+
+.produtos ul li p {
+  background-color: #f7f7f7;
+  text-align: center;
+}
+
+.produtos ul li h3 {
+  color: #151875;
+  margin: 15px 0 0 0;
+}
+
+.produtos ul li h3 span {
+  border-bottom: 1px solid rgb(134, 134, 134);
+}
+
+/* convite */
+.convite {
+  padding: 5vw 10vw 5vw 10vw;
+  background: url(../src/images/back-section-update.png);
+  text-align: center;
+}
+
+.convite h2 {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #151875;
+  margin-top: 2vw;
+}
+
+.convite p button {
+  background-color: #FB2E86;
+  color: white;
+  padding: 16px 40px 16px 40px;
+  border-radius: 2px;
+  margin-top: 70px;
+}
+
+/* footer */
+footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 5vw 10vw 5vw 10vw;
+  background-color: #eeeffb;
+}
+
+footer div h3 {
+  font-size: 2.1rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+footer div h4 {
+  font-size: 1.3rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+footer div p {
+  color: #8A8FB9;
+  margin: 10px 0 10px 0;
+}
+
+footer div nav ul li a {
+  color: #8A8FB9;
+}
+
+footer div nav ul li {
+  margin: 10px 0 10px 0;
+}
